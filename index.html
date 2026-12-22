@@ -1,0 +1,2360 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cercetare istorică documentară despre Al Doilea Arbitraj de la Viena din 30 august 1940, cauzele, consecințele și anularea sa în 1947.">
+<meta name="author" content="Gabriel Lungu">
+<title>Al Doilea Arbitraj de la Viena | 1940–1947</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --navy:#102b4c;
+ --deep:#091a30;
+ --blue:#1d5bbf;
+ --light:#eff6ff;
+ --line:#cbd5e1;
+ --ink:#172033;
+ --muted:#526174;
+ --white:#fff;
+ --green:#166534;
+ --red:#991b1b;
+ --amber:#d97706;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:"Plus Jakarta Sans",sans-serif;
+ background:#f5f8fc;
+ color:var(--ink);
+ line-height:1.75;
+}
+button{font:inherit;cursor:pointer}
+a{color:#174c9c;font-weight:600}
+a:hover{text-decoration:none}
+button:focus-visible,a:focus-visible{
+ outline:3px solid #f59e0b;
+ outline-offset:3px;
+}
+.container{max-width:1180px;margin:auto;padding:0 20px}
+header{
+ background:linear-gradient(130deg,var(--deep),var(--navy));
+ color:white;
+ padding:34px 0 28px;
+ border-bottom:4px solid var(--blue);
+}
+.eyebrow{
+ text-transform:uppercase;
+ letter-spacing:2px;
+ color:#93c5fd;
+ font-size:.75rem;
+ font-weight:700;
+}
+h1,h2{font-family:"Newsreader",Georgia,serif}
+h1{
+ font-size:clamp(2rem,4vw,3.2rem);
+ line-height:1.15;
+ margin:10px 0;
+}
+.lead{max-width:950px;color:#dbeafe;margin-top:12px}
+.meta-box{
+ display:flex;
+ flex-wrap:wrap;
+ gap:12px 22px;
+ margin-top:14px;
+ padding:11px 15px;
+ background:rgba(255,255,255,.07);
+ border:1px solid rgba(255,255,255,.22);
+ border-radius:9px;
+ font-size:.86rem;
+ color:#e2e8f0;
+}
+.meta-box strong{color:#ffffff}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{
+ border:1px solid #ffffff44;
+ background:#ffffff13;
+ border-radius:30px;
+ padding:5px 12px;
+ font-size:.78rem;
+}
+.navwrap{background:var(--deep);position:sticky;top:0;z-index:20}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:8px 0}
+nav button{
+ background:transparent;
+ color:#dbeafe;
+ border:0;
+ border-radius:7px;
+ padding:10px 12px;
+ font-size:.8rem;
+ font-weight:700;
+}
+nav button:hover,nav button.active{background:white;color:var(--deep)}
+main{padding:30px 0 45px;min-height:70vh}
+.panel{display:none}
+.panel.active{display:block}
+.card{
+ background:white;
+ border:1px solid var(--line);
+ border-radius:12px;
+ padding:25px;
+ margin-bottom:20px;
+ box-shadow:0 4px 16px #0f294a08;
+}
+h2{
+ font-size:1.8rem;
+ color:var(--deep);
+ border-bottom:1px solid var(--line);
+ padding-bottom:11px;
+ margin-bottom:17px;
+}
+h3{font-size:1.05rem;color:var(--navy);margin:19px 0 7px}
+p{margin:9px 0}
+ul,ol{padding-left:23px;margin:9px 0 15px}
+li{margin:6px 0}
+.kicker{
+ font-size:.75rem;
+ text-transform:uppercase;
+ letter-spacing:1.5px;
+ color:var(--blue);
+ font-weight:700;
+}
+.muted{color:var(--muted)}
+.small{font-size:.84rem}
+.ref{color:#174c9c;font-size:.8em;font-weight:700}
+.callout{
+ background:var(--light);
+ border-left:4px solid var(--blue);
+ padding:15px 18px;
+ border-radius:5px;
+ margin:17px 0;
+}
+.warning{
+ background:#fff7ed;
+ border-left:4px solid #c2410c;
+ padding:14px 17px;
+ border-radius:5px;
+ margin:16px 0;
+}
+.stats{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:12px;
+ margin:20px 0;
+}
+.stat{
+ background:#f2f7ff;
+ border:1px solid #c8dcfb;
+ border-radius:9px;
+ padding:15px;
+}
+.stat b{
+ display:block;
+ color:var(--blue);
+ font:700 1.35rem "Newsreader",serif;
+}
+.stat span{font-size:.82rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mini{
+ background:#f7faff;
+ border:1px solid var(--line);
+ border-top:3px solid var(--blue);
+ border-radius:9px;
+ padding:15px;
+}
+.mini h3{margin-top:0}
+.chapter-layout{
+ display:grid;
+ grid-template-columns:270px 1fr;
+ gap:18px;
+ align-items:start;
+}
+.chapter-menu{
+ background:white;
+ border:1px solid var(--line);
+ border-radius:10px;
+ overflow:hidden;
+}
+.chapter-menu button{
+ display:block;
+ width:100%;
+ padding:12px 13px;
+ text-align:left;
+ background:white;
+ border:0;
+ border-bottom:1px solid #e2e8f0;
+ font-weight:600;
+ font-size:.85rem;
+ color:var(--ink);
+}
+.chapter-menu button.active,.chapter-menu button:hover{
+ background:var(--navy);
+ color:white;
+}
+.chapter-body{min-height:500px}
+.controls{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ margin-top:22px;
+ padding-top:16px;
+ border-top:1px solid var(--line);
+}
+.btn{
+ background:white;
+ color:var(--navy);
+ border:1px solid var(--line);
+ border-radius:7px;
+ padding:9px 14px;
+ font-weight:700;
+}
+.btn:hover{background:#f1f5f9}
+.btn.primary{background:var(--blue);color:white;border-color:var(--blue)}
+.btn.active-tool{background:var(--amber);color:white;border-color:var(--amber)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.timeline{
+ border-left:3px solid var(--blue);
+ padding-left:22px;
+ margin:18px 0 0 8px;
+}
+.event{
+ position:relative;
+ background:#f7faff;
+ border:1px solid var(--line);
+ border-radius:9px;
+ padding:13px 15px;
+ margin-bottom:13px;
+}
+.event:before{
+ content:"";
+ position:absolute;
+ left:-30px;
+ top:18px;
+ width:11px;
+ height:11px;
+ background:var(--blue);
+ border:3px solid white;
+ border-radius:50%;
+}
+.date{font-weight:700;color:var(--blue);font-size:.84rem}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}
+.tabs button{
+ background:white;
+ border:1px solid var(--line);
+ border-radius:7px;
+ padding:9px 13px;
+ color:var(--navy);
+ font-weight:700;
+}
+.tabs button.active{background:var(--navy);color:white}
+.mapstage{display:none}
+.mapstage.active{display:block}
+.mapframe{
+ background:#f7faff;
+ border:1px solid var(--line);
+ border-radius:9px;
+ padding:12px;
+ text-align:center;
+}
+.legend{
+ background:white;
+ border:1px solid var(--line);
+ padding:13px;
+ border-radius:7px;
+ text-align:left;
+ margin-top:10px;
+ font-size:.86rem;
+}
+
+/* Hartă interactivă */
+.imap-toolbar{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:center;
+ justify-content:space-between;
+ gap:8px;
+ margin:12px 0 10px;
+ padding:8px 10px;
+ background:#f2f7ff;
+ border:1px solid var(--line);
+ border-radius:9px;
+}
+.imap-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.imap-zoom-val{
+ min-width:52px;
+ text-align:center;
+ font-size:.84rem;
+ font-weight:700;
+ color:var(--navy);
+ font-variant-numeric:tabular-nums;
+}
+.imap-viewport{
+ position:relative;
+ width:100%;
+ height:540px;
+ overflow:hidden;
+ border:1px solid var(--line);
+ border-radius:9px;
+ background:#0d1522;
+ cursor:grab;
+ user-select:none;
+ touch-action:none;
+}
+.imap-viewport.dragging{cursor:grabbing}
+.imap-viewport.pin-mode{cursor:crosshair}
+.imap-canvas{
+ position:absolute;
+ top:0;
+ left:0;
+ transform-origin:0 0;
+ will-change:transform;
+}
+.imap-canvas img{
+ display:block;
+ max-width:none;
+ pointer-events:none;
+}
+.imap-pin{
+ position:absolute;
+ width:16px;
+ height:16px;
+ border-radius:50% 50% 50% 0;
+ background:var(--amber);
+ border:2px solid #fff;
+ rotate:-45deg;
+ transform-origin:center bottom;
+ transform:translate(-50%,-100%);
+ cursor:pointer;
+ box-shadow:0 3px 10px rgba(0,0,0,.55);
+}
+.imap-pin:hover{scale:1.2}
+.imap-note{
+ margin-top:10px;
+ padding:12px 14px;
+ background:#f8fbff;
+ border:1px solid var(--line);
+ border-left:4px solid var(--amber);
+ border-radius:7px;
+ text-align:left;
+}
+
+.document{
+ border:1px solid var(--line);
+ border-left:4px solid var(--blue);
+ border-radius:7px;
+ padding:17px;
+ margin:14px 0;
+ background:#f8fbff;
+}
+.document h3{margin:3px 0}
+.tag{
+ color:var(--blue);
+ font-size:.76rem;
+ font-weight:700;
+ text-transform:uppercase;
+}
+.quiz-option{
+ display:block;
+ width:100%;
+ text-align:left;
+ background:white;
+ border:1px solid var(--line);
+ border-radius:8px;
+ padding:12px;
+ margin:8px 0;
+}
+.quiz-option:hover:not(:disabled){border-color:var(--blue);background:#f2f7ff}
+.quiz-option.correct{background:#dcfce7;border:2px solid #15803d}
+.quiz-option.wrong{background:#fee2e2;border:2px solid #b91c1c}
+.quiz-option:disabled{opacity:1}
+.progress{
+ height:8px;
+ background:#e2e8f0;
+ border-radius:20px;
+ overflow:hidden;
+ margin:12px 0;
+}
+.progress div{
+ height:100%;
+ background:var(--blue);
+ width:0;
+ transition:width .2s ease;
+}
+.source-list li{margin-bottom:13px}
+footer{
+ padding:22px 0;
+ background:#eaf0f8;
+ color:var(--muted);
+ font-size:.82rem;
+ border-top:1px solid var(--line);
+}
+#presentBtn{float:right}
+body.presentation{background:#e8eef7}
+body.presentation .card{padding:32px;box-shadow:0 8px 25px #0f294a15}
+body.presentation .lead{max-width:100%}
+@media(max-width:850px){
+ .chapter-layout,.two,.three{grid-template-columns:1fr}
+ .chapter-menu{max-height:300px;overflow:auto}
+ .imap-viewport{height:400px}
+}
+@media(max-width:550px){
+ .container{padding:0 12px}
+ .card{padding:16px}
+ nav button{font-size:.72rem;padding:8px}
+ .controls .btn{font-size:.8rem}
+ #presentBtn{float:none;margin-bottom:12px}
+ .imap-viewport{height:320px}
+}
+@media print{
+ .navwrap,.controls,#presentBtn,.imap-toolbar{display:none!important}
+ .panel{display:block!important}
+ .card{box-shadow:none;break-inside:avoid}
+ body{background:white}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<button class="btn" id="presentBtn" type="button">Mod prezentare</button>
+<div class="eyebrow">Proiect de cercetare istorică</div>
+<h1>Al Doilea Arbitraj de la Viena</h1>
+<p class="lead">
+30 august 1940. Contextul internațional, interesele marilor puteri,
+modificarea frontierei, consecințele asupra populației și anularea
+hotărârii prin Tratatul de Pace din 1947.
+</p>
+<div class="meta-box" aria-label="Datele proiectului">
+<span><strong>Elev:</strong> Gabriel Lungu</span>
+<span><strong>Profesor coordonator:</strong> Petrică Ciocan</span>
+<span><strong>Instituția:</strong> Colegiul Național Militar „Ștefan cel Mare”, Câmpulung Moldovenesc</span>
+</div>
+<div class="pills">
+<span class="pill">Istorie contemporană</span>
+<span class="pill">România și Ungaria</span>
+<span class="pill">1940–1947</span>
+<span class="pill">Cercetare documentară</span>
+</div>
+</div>
+</header>
+
+<div class="navwrap">
+<div class="container">
+<nav aria-label="Navigare principală">
+<button class="active" data-tab="intro" type="button" aria-current="page">Prezentare</button>
+<button data-tab="research" type="button">Capitole</button>
+<button data-tab="timeline" type="button">Cronologie</button>
+<button data-tab="maps" type="button">Hărți</button>
+<button data-tab="analysis" type="button">Analiză</button>
+<button data-tab="memory" type="button">Memorie</button>
+<button data-tab="documents" type="button">Documente</button>
+<button data-tab="bibliography" type="button">Bibliografie</button>
+<button data-tab="quiz" type="button">Evaluare</button>
+<button data-tab="conclusion" type="button">Concluzii</button>
+</nav>
+</div>
+</div>
+
+<main class="container">
+
+<!-- PREZENTARE -->
+
+<section class="panel active" id="intro">
+<div class="card">
+<div class="kicker">Tema cercetării</div>
+<h2>O decizie teritorială impusă într-un context european tensionat</h2>
+
+<p>
+Al Doilea Arbitraj de la Viena a fost o hotărâre adoptată la
+30 august 1940 de Germania și Italia. Prin aceasta, România a fost
+obligată să cedeze Ungariei un teritoriu cunoscut convențional drept
+„Transilvania de Nord”. Teritoriul cuprindea nordul Transilvaniei și
+zone din Crișana, Maramureș și Ținutul Secuiesc.
+<span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Hotărârea a fost luată într-un moment în care Germania domina o mare
+parte a Europei, iar România se confrunta cu o criză diplomatică și
+teritorială. Decizia a modificat frontiera româno-ungară și a afectat
+viața unei populații numeroase și diverse.
+<span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Schimbarea administrației a fost urmată de tensiuni, acte de violență
+împotriva civililor, deplasări de populație și discriminare.
+În 1944, situația militară s-a schimbat, iar în 1947 Tratatul de Pace
+de la Paris a declarat hotărârile din 1940 nule și neavenite.
+<span class="ref">[3, 4, 5]</span>
+</p>
+
+<div class="callout">
+<strong>Întrebarea centrală a cercetării:</strong>
+În ce măsură Al Doilea Arbitraj de la Viena a fost rezultatul
+intereselor strategice ale Germaniei și Italiei și cum a influențat
+acesta viața populației din teritoriul transferat?
+</div>
+
+<div class="stats">
+<div class="stat">
+<b>30 august 1940</b>
+<span>Data hotărârii <span class="ref">[1]</span></span>
+</div>
+<div class="stat">
+<b>aprox. 43.000 km²</b>
+<span>Suprafața aproximativă a teritoriului transferat <span class="ref">[2]</span></span>
+</div>
+<div class="stat">
+<b>2.577.291</b>
+<span>Populația înregistrată în recensământul maghiar din 1941, potrivit tabelului citat de Macartney <span class="ref">[5, 6]</span></span>
+</div>
+<div class="stat">
+<b>10 februarie 1947</b>
+<span>Semnarea Tratatului de Pace de la Paris <span class="ref">[3]</span></span>
+</div>
+</div>
+
+<p class="small muted">
+Notă statistică: cifra de 2.577.291 este preluată din tabelul
+recensământului maghiar din 1941 reprodus de C. A. Macartney și
+citat în literatura despre Holocaustul din Transilvania de Nord.
+Recensămintele pot folosi criterii diferite pentru limbă maternă,
+naționalitate și apartenență etnică. Aceste categorii nu trebuie
+confundate. <span class="ref">[5, 6]</span>
+</p>
+</div>
+
+<div class="card" id="introMapHost">
+<div class="kicker">Document cartografic</div>
+<h2>Regatul României — Harta administrativă (1938)</h2>
+<p class="small muted" id="introMapCaption">
+Hartă administrativă istorică (seria Stiefel, 1938): folosește zoom-ul, deplasarea și markerele pentru a evidenția teritoriile vizate în 1940.
+</p>
+</div>
+
+<div class="card">
+<div class="kicker">Obiective și metodologie</div>
+<h2>Direcțiile cercetării</h2>
+
+<div class="two">
+<div class="mini">
+<h3>Obiective</h3>
+<ul>
+<li>Explicarea contextului european din 1940.</li>
+<li>Analizarea intereselor României, Ungariei, Germaniei și Italiei.</li>
+<li>Prezentarea hotărârii și a modificării frontierei.</li>
+<li>Evaluarea consecințelor asupra populației.</li>
+<li>Urmărirea evoluțiilor din 1944–1947.</li>
+</ul>
+</div>
+
+<div class="mini">
+<h3>Metode</h3>
+<ul>
+<li>Analiza documentelor diplomatice.</li>
+<li>Compararea studiilor istorice.</li>
+<li>Verificarea datelor demografice.</li>
+<li>Analiza critică a surselor.</li>
+<li>Compararea prevederilor juridice din 1944 și 1947.</li>
+</ul>
+</div>
+</div>
+
+<h3>Ipoteza de lucru</h3>
+<p>
+Hotărârea din 30 august 1940 a fost determinată în principal de
+raportul de putere din Europa și de interesele strategice ale
+Germaniei și Italiei. Consecințele sale au depășit domeniul
+teritorial, afectând instituțiile, relațiile dintre comunități și
+viața civililor.
+</p>
+
+<h3>Delimitarea cercetării</h3>
+<p>
+Lucrarea urmărește perioada 1920–1947. Anul 1920 oferă contextul
+revizionismului ungar, iar anul 1947 marchează anularea juridică a
+hotărârii din 1940 prin Tratatul de Pace de la Paris.
+</p>
+
+<h3>Precizarea terminologiei</h3>
+<p>
+În documentele internaționale, evenimentul este denumit de regulă
+„Second Vienna Award”. În istoriografia românească este folosită
+frecvent denumirea „Al Doilea Dictat de la Viena”. În această lucrare
+folosesc termenul „arbitraj” atunci când mă refer la denumirea
+documentului internațional și explic caracterul constrângător al
+deciziei în analiza istorică.
+</p>
+</div>
+</section>
+
+<!-- CAPITOLE -->
+
+<section class="panel" id="research">
+<div class="chapter-layout">
+<div class="chapter-menu" id="chapterMenu" aria-label="Lista capitolelor"></div>
+
+<div class="card chapter-body">
+<div id="chapterContent"></div>
+<div class="controls">
+<button class="btn" id="previous" type="button">Capitolul anterior</button>
+<button class="btn primary" id="next" type="button">Capitolul următor</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CRONOLOGIE -->
+
+<section class="panel" id="timeline">
+<div class="card">
+<div class="kicker">Repere cronologice</div>
+<h2>Evenimentele principale, 1920–1947</h2>
+<p>
+Cronologia evidențiază evenimentele care au creat contextul
+arbitrajului, au modificat situația teritoriului și au dus la
+anularea juridică a hotărârii.
+</p>
+<div class="timeline" id="timelineContent"></div>
+</div>
+</section>
+
+<!-- HĂRȚI -->
+
+<section class="panel" id="maps">
+<div class="card">
+<div class="kicker">Evoluție teritorială</div>
+<h2>Schimbarea frontierei româno-ungare</h2>
+
+<p>
+Compară situația administrativ-teritorială din 1938 cu modificările din
+1940 și cu organizarea administrativă și restabilirea frontierei prin Tratatul de Pace din 1947.
+</p>
+
+<div class="tabs">
+<button class="active" data-map="map38" type="button">1938</button>
+<button data-map="map40" type="button">1940</button>
+<button data-map="map47" type="button">1947</button>
+</div>
+
+<div class="mapstage active" id="map38">
+<div class="mapframe" id="map38Host">
+<div class="legend" id="map38Legend">
+<strong>Situația din 1938</strong>
+<p>
+Frontiera româno-ungară era cea stabilită după Primul Război
+Mondial. Teritoriile care urmau să fie transferate în 1940 se aflau
+în componența României.
+</p>
+</div>
+</div>
+</div>
+
+<div class="mapstage" id="map40">
+<div class="mapframe" id="map40Host">
+<div class="legend" id="map40Legend">
+<strong>30 august 1940 — Împărțirea administrativ-teritorială în anul 1940</strong>
+<p>
+Germania și Italia au impus transferul teritorial către Ungaria.
+Teritoriul este cunoscut convențional drept Transilvania de Nord.
+El cuprindea și zone din Crișana, Maramureș și Ținutul Secuiesc.
+<span class="ref">[1, 2]</span>
+</p>
+</div>
+</div>
+</div>
+
+<div class="mapstage" id="map47">
+<div class="mapframe" id="map47Host">
+<div class="legend" id="map47Legend">
+<strong>10 februarie 1947 — Organizarea administrativă și restabilirea frontierei</strong>
+<p>
+Articolul 2 al Tratatului de Pace a declarat nule hotărârile din
+1940 și a restabilit frontiera româno-ungară conform situației de la
+1 ianuarie 1938. <span class="ref">[3]</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ANALIZĂ -->
+
+<section class="panel" id="analysis">
+<div class="card">
+<div class="kicker">Interpretare istorică</div>
+<h2>Cauzele și consecințele arbitrajului</h2>
+
+<h3>1. Contextul internațional</h3>
+<p>
+În 1940, Europa era în plin război. Germania obținuse victorii
+militare importante în vestul continentului. Franța fusese înfrântă,
+iar Marea Britanie continua lupta împotriva Germaniei. În Europa
+Centrală și de Est, influența Berlinului devenise decisivă.
+România se afla într-o poziție diplomatică vulnerabilă.
+<span class="ref">[2]</span>
+</p>
+
+<h3>2. Criza teritorială a României în 1940</h3>
+<p>
+La 26 iunie 1940, Uniunea Sovietică a adresat României un ultimatum
+privind Basarabia și nordul Bucovinei. România a acceptat evacuarea
+acestor teritorii. În august 1940, conflictul cu Ungaria privind
+Transilvania s-a intensificat. La 7 septembrie 1940, prin Tratatul
+de la Craiova, România a cedat Bulgariei Cadrilaterul.
+Aceste evenimente au demonstrat izolarea diplomatică a statului
+român. <span class="ref">[2]</span>
+</p>
+
+<h3>3. Revizionismul ungar</h3>
+<p>
+Ungaria urmărea revizuirea frontierelor stabilite prin Tratatul de
+la Trianon din 4 iunie 1920. Conducerea ungară considera că tratatul
+îi impusese pierderi teritoriale importante. În perioada interbelică,
+revizionismul a devenit o direcție centrală a politicii externe
+ungare. În 1940, Budapesta a folosit sprijinul Germaniei și Italiei
+pentru a obține modificarea frontierei cu România.
+<span class="ref">[2]</span>
+</p>
+
+<h3>4. Interesele Germaniei și Italiei</h3>
+<p>
+Germania urmărea menținerea controlului politic asupra Europei
+Centrale și de Sud-Est. România avea o importanță economică și
+strategică datorită resurselor petroliere și poziției sale geografice.
+Berlinul dorea să evite un conflict militar între România și Ungaria,
+două state importante pentru interesele sale regionale.
+Italia a participat la hotărâre alături de Germania.
+<span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Decizia trebuie înțeleasă și în raport cu politica Germaniei de
+asigurare a resurselor și a stabilității în sud-estul Europei.
+Intervenția celor două puteri nu a reprezentat o soluție negociată
+în condiții de egalitate între România și Ungaria.
+</p>
+
+<h3>5. Negocierile și hotărârea de la Viena</h3>
+<p>
+Negocierile româno-ungare de la Turnu Severin din august 1940 nu au
+dus la un acord. La 30 august, reprezentanții României și Ungariei
+au fost convocați la Viena. Miniștrii de externe ai Germaniei și
+Italiei au comunicat hotărârea teritorială. România a acceptat-o
+în condiții de presiune politică și militară.
+<span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Documentul internațional este intitulat „Award relating to the
+Territory ceded by Romania to Hungary”. Denumirea formală nu trebuie
+să ascundă raportul de putere în care a fost adoptată hotărârea.
+În istoriografia românească, termenul „dictat” subliniază caracterul
+constrângător al acesteia.
+<span class="ref">[1, 2]</span>
+</p>
+
+<h3>6. Teritoriul și populația</h3>
+<p>
+Teritoriul cedat Ungariei este cunoscut convențional drept
+Transilvania de Nord. El cuprindea nordul Transilvaniei și zone din
+Crișana, Maramureș și Ținutul Secuiesc. Literatura istorică indică
+o suprafață de aproximativ 43.000 km². Valorile exacte pot varia
+în funcție de delimitarea și metoda de calcul folosite.
+<span class="ref">[2]</span>
+</p>
+
+<p>
+Recensământul maghiar din 1941 a înregistrat 2.577.291 de locuitori
+în teritoriul transferat, conform tabelului reprodus de C. A.
+Macartney. Tabelul indică 1.347.012 persoane în categoria Magyar,
+1.066.353 în categoria Romanian, 47.501 în categoria German și
+45.593 în categoria Yiddish. <span class="ref">[5, 6]</span>
+</p>
+
+<p>
+Aceste valori trebuie prezentate ca rezultate ale unui recensământ
+realizat de autoritățile maghiare în 1941. Ele nu pot fi comparate
+automat cu datele recensământului românesc din 1930, deoarece
+metodologia, criteriile de clasificare și contextul politic erau
+diferite. Naționalitatea declarată și limba maternă sunt indicatori
+distincți.
+</p>
+
+<h3>7. Violențele împotriva civililor</h3>
+<p>
+În perioada instalării noii administrații au avut loc acte de
+violență împotriva populației civile. Sunt cunoscute masacrele de
+la Treznea din 9 septembrie 1940 și Ip din noaptea de 13 spre
+14 septembrie 1940. Victimele au fost în principal civili români.
+Aceste evenimente trebuie analizate pe baza documentelor și a
+cercetărilor istorice, fără generalizări asupra întregii populații
+maghiare. <span class="ref">[2, 5]</span>
+</p>
+
+<h3>8. Schimbările administrative și deplasările de populație</h3>
+<p>
+Administrația românească a fost înlocuită de administrația maghiară.
+Au fost schimbate structurile instituționale, funcționarii, sistemul
+școlar și organizarea locală. În această perioadă au existat
+refugieri, expulzări și plecări ale unor persoane din teritoriul
+transferat. Experiențele au diferit în funcție de localitate și de
+situația fiecărei comunități. <span class="ref">[2, 5]</span>
+</p>
+
+<h3>9. Persecuția evreilor și Holocaustul</h3>
+<p>
+Populația evreiască din Transilvania de Nord a fost supusă
+legislației antisemite și discriminării. În 1944, după ocuparea
+Ungariei de către Germania, autoritățile maghiare au organizat
+concentrarea evreilor în ghetouri și deportarea lor, în colaborare
+cu autoritățile germane. Deportările din Transilvania de Nord au
+avut loc în principal în mai și iunie 1944. Majoritatea deportaților
+au fost trimiși la Auschwitz-Birkenau. Aceste evenimente fac parte
+din Holocaust. <span class="ref">[5]</span>
+</p>
+
+<p>
+Raportul Comisiei Internaționale pentru Studierea Holocaustului din
+România este o sursă importantă pentru analiza politicilor
+antisemite, a deportărilor și a responsabilităților instituționale.
+Pentru o cercetare riguroasă, trebuie diferențiate măsurile
+discriminatorii, ghetoizarea și deportarea.
+<span class="ref">[5]</span>
+</p>
+
+<h3>10. Eliberarea militară și revenirea administrației</h3>
+<p>
+După 23 august 1944, România a ieșit din alianța cu Germania și a
+participat la luptele împotriva acesteia. Trupele române și sovietice
+au desfășurat operațiuni militare în Transilvania de Nord.
+La 25 octombrie 1944, teritoriul a fost eliberat de sub controlul
+militar ungar și german. <span class="ref">[4, 7]</span>
+</p>
+
+<p>
+Eliberarea militară nu a însemnat revenirea imediată și definitivă
+a administrației românești. Autoritățile române au fost retrase
+din regiune în noiembrie 1944, iar administrația sovietică a
+funcționat până în martie 1945. La 9 martie 1945 a fost aprobată
+revenirea administrației românești, iar la 13 martie a avut loc
+la Cluj o manifestare publică legată de acest eveniment.
+<span class="ref">[7, 8, 9]</span>
+</p>
+
+<h3>11. Anularea hotărârii în 1947</h3>
+<p>
+Tratatul de Pace cu România a fost semnat la Paris la
+10 februarie 1947. Articolul 1 stabilea frontierele României
+existente la 1 ianuarie 1941, cu excepția frontierei româno-ungare.
+Articolul 2 declara nule și neavenite hotărârile Arbitrajului
+de la Viena din 30 august 1940 și restabilea frontiera româno-ungară
+conform situației de la 1 ianuarie 1938. <span class="ref">[3]</span>
+</p>
+
+<div class="callout">
+<strong>Rezultatul analizei:</strong>
+Al Doilea Arbitraj de la Viena a fost rezultatul unui raport de
+putere dezechilibrat. Efectele sale au fost diplomatice, teritoriale,
+administrative și sociale. Anularea juridică din 1947 a încheiat
+cadrul legal al modificării frontierei din 1940.
+</div>
+</div>
+</section>
+
+<!-- MEMORIE -->
+
+<section class="panel" id="memory">
+<div class="card">
+<div class="kicker">Memorie și istorie</div>
+<h2>Perspective asupra evenimentului</h2>
+
+<div class="two">
+<div class="mini">
+<h3>Perspectiva diplomatică</h3>
+<p>
+Hotărârea reflectă raportul de putere din Europa anului 1940 și
+influența Germaniei și Italiei asupra statelor din regiune.
+<span class="ref">[1, 2]</span>
+</p>
+</div>
+
+<div class="mini">
+<h3>Perspectiva populației</h3>
+<p>
+Schimbarea frontierei a afectat comunități românești, maghiare,
+evreiești, germane și alte grupuri. Experiențele nu au fost identice.
+<span class="ref">[5, 6]</span>
+</p>
+</div>
+
+<div class="mini">
+<h3>Perspectiva umană</h3>
+<p>
+Violențele împotriva civililor, refugierile și deportările au produs
+suferințe și au schimbat viața comunităților locale.
+<span class="ref">[2, 5]</span>
+</p>
+</div>
+
+<div class="mini">
+<h3>Perspectiva juridică</h3>
+<p>
+Convenția de Armistițiu din 1944 a prevăzut anularea hotărârii,
+iar Tratatul de Pace din 1947 a stabilit nulitatea acesteia.
+<span class="ref">[3, 4]</span>
+</p>
+</div>
+</div>
+
+<h3>De ce trebuie comparate sursele?</h3>
+<p>
+Istoricul trebuie să verifice cine a redactat un document, când a
+fost redactat și în ce scop. Sursele românești, maghiare și
+internaționale pot folosi criterii statistice diferite.
+Naționalitatea declarată și limba maternă nu reprezintă același
+indicator. O lucrare serioasă trebuie să prezinte diferențele
+dintre surse și să evite transformarea interpretărilor în certitudini.
+<span class="ref">[2, 5, 6]</span>
+</p>
+
+<h3>Critica surselor istorice</h3>
+<p>
+Hotărârea din 1940 este o sursă primară pentru conținutul juridic
+al deciziei, dar nu este suficientă pentru a explica toate
+consecințele sociale. Pentru acestea sunt necesare rapoarte
+administrative, documente diplomatice, statistici, mărturii și
+studii istorice.
+</p>
+
+<p>
+Recensământul din 1941 oferă informații despre populație, dar
+trebuie interpretat în contextul instituțional și politic în care
+a fost realizat. Raportul Comisiei Internaționale pentru Studierea
+Holocaustului din România oferă o perspectivă documentară asupra
+persecuțiilor și deportărilor. Studiul lui Béni L. Balogh permite
+analizarea relațiilor româno-ungare din perspectivă diplomatică.
+<span class="ref">[2, 5, 6]</span>
+</p>
+
+<h3>Importanța memoriei istorice</h3>
+<p>
+Studierea evenimentelor din 1940–1947 ajută la înțelegerea
+consecințelor deciziilor politice asupra populației. Memoria
+istorică trebuie să recunoască suferința victimelor și să se
+bazeze pe documente și cercetare, fără să atribuie vinovății
+colective unor comunități întregi.
+<span class="ref">[5]</span>
+</p>
+</div>
+</section>
+
+<!-- DOCUMENTE -->
+
+<section class="panel" id="documents">
+<div class="card">
+<div class="kicker">Surse primare</div>
+<h2>Documente istorice fundamentale</h2>
+
+<div class="document">
+<div class="tag">Documentul 1 · 30 august 1940</div>
+<h3>Hotărârea privind teritoriul cedat de România Ungariei</h3>
+<p>
+Documentul stabilește transferul teritorial către Ungaria și
+condițiile de evacuare și preluare a administrației.
+</p>
+<p><strong>Importanță istorică:</strong>
+reprezintă actul diplomatic central al cercetării. Permite
+analizarea conținutului juridic și a modului în care a fost
+stabilită noua frontieră.
+</p>
+<p>
+<a href="https://legal.un.org/riaa/cases/vol_XXVIII/407-412.pdf" target="_blank" rel="noopener noreferrer">
+Consultă documentul în colecția ONU, volumul XXVIII, paginile 407–412
+</a>.
+<span class="ref">[1]</span>
+</p>
+</div>
+
+<div class="document">
+<div class="tag">Documentul 2 · 12 septembrie 1944</div>
+<h3>Convenția de Armistițiu cu România, articolul 19</h3>
+<p>
+Articolul 19 prevedea că guvernele aliate considerau hotărârea de
+la Viena privind Transilvania nulă și neavenită și erau de acord
+ca Transilvania sau cea mai mare parte a acesteia să revină
+României, sub rezerva confirmării prin tratatul de pace.
+</p>
+<p><strong>Importanță istorică:</strong>
+documentul arată că anularea hotărârii din 1940 a fost inclusă
+în cadrul diplomatic al armistițiului din 1944.
+</p>
+<p>
+<a href="https://avalon.law.yale.edu/wwii/rumania.asp" target="_blank" rel="noopener noreferrer">
+Consultă textul Convenției de Armistițiu, Avalon Project
+</a>.
+<span class="ref">[4]</span>
+</p>
+</div>
+
+<div class="document">
+<div class="tag">Documentul 3 · 10 februarie 1947</div>
+<h3>Tratatul de Pace cu România, articolele 1 și 2</h3>
+<p>
+Articolul 1 stabilea frontierele României existente la
+1 ianuarie 1941, cu excepția frontierei româno-ungare.
+Articolul 2 declara nule și neavenite hotărârile Arbitrajului
+de la Viena și restabilea frontiera româno-ungară conform
+situației de la 1 ianuarie 1938.
+</p>
+<p><strong>Importanță istorică:</strong>
+reprezintă baza juridică internațională pentru anularea
+hotărârii din 1940.
+</p>
+<p>
+<a href="https://treaties.un.org/doc/Publication/UNTS/Volume%2042/v42.pdf" target="_blank" rel="noopener noreferrer">
+Consultă Tratatul de Pace în United Nations Treaty Series, volumul 42
+</a>.
+<span class="ref">[3]</span>
+</p>
+</div>
+
+<div class="document">
+<div class="tag">Documentul 4 · 2004</div>
+<h3>Raportul Comisiei Internaționale pentru Studierea Holocaustului din România</h3>
+<p>
+Raportul documentează persecuția evreilor, deportările din 1944
+și contextul politic și administrativ al perioadei.
+</p>
+<p><strong>Importanță istorică:</strong>
+oferă informații pentru analiza Holocaustului și a
+responsabilităților instituționale.
+</p>
+<p>
+<a href="https://www.ushmm.org/m/pdfs/20080725-romania-commission-holocaust-history.pdf" target="_blank" rel="noopener noreferrer">
+Consultă raportul în format PDF
+</a>.
+<span class="ref">[5]</span>
+</p>
+</div>
+
+<div class="document">
+<div class="tag">Documentul 5 · 1945</div>
+<h3>Documente diplomatice privind revenirea administrației românești</h3>
+<p>
+Corespondența diplomatică din martie 1945 arată că revenirea
+administrației românești a depins de acordul autorităților sovietice.
+</p>
+<p><strong>Importanță istorică:</strong>
+permite diferențierea dintre eliberarea militară din octombrie
+1944 și revenirea administrației românești în martie 1945.
+</p>
+<p>
+<a href="https://history.state.gov/historicaldocuments/frus1945v05/d370" target="_blank" rel="noopener noreferrer">
+Consultă documentul diplomatic publicat de Office of the Historian
+</a>.
+<span class="ref">[8]</span>
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- BIBLIOGRAFIE -->
+
+<section class="panel" id="bibliography">
+<div class="card">
+<div class="kicker">Aparat critic</div>
+<h2>Bibliografie și surse</h2>
+
+<p>
+Bibliografia este organizată în funcție de tipul sursei.
+Documentele diplomatice sunt surse primare. Monografiile și
+rapoartele istorice sunt surse secundare sau lucrări de sinteză.
+Trimiterile numerotate din text corespund listei de mai jos.
+</p>
+
+<h3>I. Documente și colecții oficiale</h3>
+<ol class="source-list">
+<li>
+<strong>[1] Organizația Națiunilor Unite.</strong>
+<em>Award relating to the Territory ceded by Romania to Hungary.</em>
+30 August 1940. Reports of International Arbitral Awards,
+vol. XXVIII, pp. 407–412.
+<a href="https://legal.un.org/riaa/cases/vol_XXVIII/407-412.pdf" target="_blank" rel="noopener noreferrer">
+Acces la document
+</a>.
+</li>
+
+<li>
+<strong>[3] Allied and Associated Powers și România.</strong>
+<em>Treaty of Peace with Rumania.</em>
+Paris, 10 February 1947, Articles 1–2.
+United Nations Treaty Series, vol. 42.
+<a href="https://treaties.un.org/doc/Publication/UNTS/Volume%2042/v42.pdf" target="_blank" rel="noopener noreferrer">
+Acces la document
+</a>.
+</li>
+
+<li>
+<strong>[4] Allied Powers și România.</strong>
+<em>Armistice Agreement with Rumania.</em>
+12 September 1944, Article 19.
+Avalon Project, Yale Law School.
+<a href="https://avalon.law.yale.edu/wwii/rumania.asp" target="_blank" rel="noopener noreferrer">
+Acces la document
+</a>.
+</li>
+</ol>
+
+<h3>II. Studii și lucrări istorice</h3>
+<ol class="source-list" start="4">
+<li>
+<strong>[2] Balogh, Béni L.</strong>
+<em>The Second Vienna Award and the Hungarian-Romanian Relations, 1940–1944.</em>
+Boulder: Social Science Monographs, 2011.
+589 p. ISBN 978-0-88033-682-6.
+<a href="https://cup.columbia.edu/book/the-second-vienna-award-and-the-hungarian-romanian-relations-19401944/9780880336826/" target="_blank" rel="noopener noreferrer">
+Fișa editorială
+</a>.
+</li>
+
+<li>
+<strong>[5] International Commission on the Holocaust in Romania.</strong>
+<em>Final Report.</em>
+Editors: Tuvia Friling, Radu Ioanid și Mihail E. Ionescu.
+Iași: Polirom, 2004.
+<a href="https://www.ushmm.org/m/pdfs/20080725-romania-commission-holocaust-history.pdf" target="_blank" rel="noopener noreferrer">
+Acces la raport
+</a>.
+</li>
+
+<li>
+<strong>[6] Macartney, C. A.</strong>
+<em>October Fifteenth: A History of Modern Hungary, 1929–1945.</em>
+Edinburgh: Edinburgh University Press, 1957, vol. I, p. 423.
+Datele recensământului din 1941 privind populația teritoriului
+transferat sunt reproduse în literatura despre Transilvania de Nord.
+</li>
+
+<li>
+<strong>[7] Sălăgean, Marcela.</strong>
+<em>The Soviet Administration in Northern Transylvania, November 1944 – March 1945.</em>
+East European Monographs, 2002.
+<a href="https://cup.columbia.edu/book/the-soviet-administration-in-northern-transylvania/9780880334969/" target="_blank" rel="noopener noreferrer">
+Fișa editorială
+</a>.
+</li>
+</ol>
+
+<h3>III. Documentare istorică și surse instituționale</h3>
+<ol class="source-list" start="8">
+<li>
+<strong>[8] Office of the Historian, U.S. Department of State.</strong>
+<em>Foreign Relations of the United States, Diplomatic Papers, 1945, Europe, Volume V.</em>
+Document privind corespondența lui Petru Groza din martie 1945.
+<a href="https://history.state.gov/historicaldocuments/frus1945v05/d370" target="_blank" rel="noopener noreferrer">
+Acces la document
+</a>.
+</li>
+
+<li>
+<strong>[9] AGERPRES.</strong>
+„Al Doilea Război Mondial, 1945: Restabilirea administrației românești în partea de nord-est a Transilvaniei”.
+9 martie 2020.
+<a href="https://agerpres.ro/documentare/2020/03/09/al-doilea-razboi-mondial-1945-restabilirea-administratiei-romanesti-in-partea-de-nord-est-a-transilvaniei--461935" target="_blank" rel="noopener noreferrer">
+Acces la material
+</a>.
+</li>
+</ol>
+
+<h3>IV. Material cartografic</h3>
+<p>
+Hărțile din fișierele <code>harta_2.jpeg</code> (1938), <code>1940.jpeg</code> și <code>1947.jpeg</code>
+sunt folosite pentru vizualizarea organizării administrative și a evoluției frontierei în etapele 1938, 1940 și 1947.
+</p>
+
+<div class="callout">
+<strong>Regulă de citare:</strong>
+Pentru o statistică exactă, indică pagina sau tabelul din care
+provine. Pentru o hartă, identifică autorul, anul, editura,
+instituția sau arhiva. Nu folosi o pagină generală drept dovadă
+pentru o informație care apare într-un document separat.
+</div>
+
+</div>
+</section>
+
+<!-- TEST -->
+
+<section class="panel" id="quiz">
+<div class="card">
+<div class="kicker">Verificarea cunoștințelor</div>
+<h2>Test de evaluare</h2>
+<p>
+Testul verifică înțelegerea contextului, a documentelor și a
+consecințelor celui de-Al Doilea Arbitraj de la Viena.
+</p>
+
+<div class="progress"><div id="progressBar"></div></div>
+<div id="quizArea"></div>
+<div id="quizResult" class="callout" hidden></div>
+
+<div class="controls">
+<button class="btn" id="restartQuiz" type="button">Reia testul</button>
+<button class="btn primary" id="nextQuestion" type="button" disabled>
+Următoarea întrebare
+</button>
+</div>
+</div>
+</section>
+
+<!-- CONCLUZII -->
+
+<section class="panel" id="conclusion">
+<div class="card">
+<div class="kicker">Rezultatele cercetării</div>
+<h2>Concluzii</h2>
+
+<p>
+Al Doilea Arbitraj de la Viena din 30 august 1940 a reprezentat
+o consecință a schimbării raporturilor de putere din Europa în
+timpul celui de-Al Doilea Război Mondial. Germania și Italia au
+impus o soluție teritorială favorabilă Ungariei, într-un moment
+în care România se afla într-o situație diplomatică și militară
+dificilă. <span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Analiza documentelor arată că hotărârea nu a rezultat dintr-o
+negociere desfășurată în condiții de egalitate între România și
+Ungaria. Intervenția Germaniei și Italiei a reflectat interesele
+strategice ale celor două puteri în Europa Centrală și de Sud-Est.
+<span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Transferul teritorial a schimbat frontiera româno-ungară și a
+afectat viața unei populații numeroase și diverse. Schimbarea
+administrației a fost însoțită de tensiuni, acte de violență,
+deplasări de populație și discriminare. În cazul comunității
+evreiești, persecuțiile au culminat cu deportările din 1944,
+parte a Holocaustului. <span class="ref">[2, 5, 6]</span>
+</p>
+
+<p>
+Evenimentele din 1944 au schimbat situația militară și politică.
+Eliberarea teritoriului la 25 octombrie 1944 trebuie diferențiată
+de revenirea administrației românești, aprobată în martie 1945.
+Tratatul de Pace de la Paris din 10 februarie 1947 a stabilit
+nulitatea hotărârii de la Viena și restabilirea frontierei
+româno-ungare conform situației de la 1 ianuarie 1938.
+<span class="ref">[3, 4, 7, 8, 9]</span>
+</p>
+
+<div class="callout">
+<strong>Răspuns la întrebarea centrală:</strong>
+Al Doilea Arbitraj de la Viena a fost determinat în principal
+de interesele strategice ale Germaniei și Italiei și de
+vulnerabilitatea diplomatică a României în 1940. Consecințele
+sale au afectat frontiera, administrația și viața populației.
+Anularea hotărârii în 1947 a restabilit juridic frontiera
+româno-ungară anterioară.
+</div>
+
+<h3>Limitele cercetării</h3>
+<p>
+Cercetarea folosește documente diplomatice, studii istorice și
+date statistice publicate. Unele cifre demografice depind de
+criteriile recensămintelor, iar hărțile ilustrative necesită
+verificarea și precizarea detaliată a provenienței fiecăreia.
+O cercetare extinsă ar putea include documente de arhivă locale,
+mărturii și comparații statistice detaliate.
+</p>
+
+<h3>Direcții pentru cercetări viitoare</h3>
+<ul>
+<li>Compararea recensămintelor românești și maghiare din 1930 și 1941.</li>
+<li>Analiza documentelor diplomatice germane, italiene, românești și maghiare.</li>
+<li>Studierea experiențelor comunităților locale prin mărturii și arhive.</li>
+<li>Analiza juridică a Convenției de Armistițiu din 1944 și a Tratatului de Pace din 1947.</li>
+<li>Compararea administrației românești, maghiare și sovietice în perioada 1940–1945.</li>
+</ul>
+</div>
+</section>
+
+</main>
+<footer>
+<div class="container">
+<p><strong>Elev:</strong> Gabriel Lungu · <strong>Profesor coordonator:</strong> Petrică Ciocan · Colegiul Național Militar „Ștefan cel Mare”, Câmpulung Moldovenesc</p>
+<p>Proiect de cercetare istorică: Al Doilea Arbitraj de la Viena, 30 august 1940. Perioada analizată: 1920–1947.</p>
+<p>Documentele, interpretările și datele statistice sunt însoțite de trimiteri bibliografice.</p>
+</div>
+</footer>
+
+<script>
+"use strict";
+
+const MAP_ASSETS = {
+ map1938: "harta_2.jpeg",
+ map1940: "1940.jpeg",
+ map1947: "1947.jpeg"
+};
+
+function escapeHtml(str){
+ return String(str).replace(/[&<>"']/g, function(ch){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+ });
+}
+
+/* NAVIGARE PRINCIPALĂ */
+
+const navButtons = Array.prototype.slice.call(document.querySelectorAll("nav button[data-tab]"));
+const panels = Array.prototype.slice.call(document.querySelectorAll(".panel"));
+
+function openTab(tabId){
+ if(!tabId) return;
+ navButtons.forEach(function(item){
+  const isCurrent = item.getAttribute("data-tab") === tabId;
+  item.classList.toggle("active", isCurrent);
+  if(isCurrent){
+   item.setAttribute("aria-current", "page");
+  }else{
+   item.removeAttribute("aria-current");
+  }
+ });
+
+ panels.forEach(function(panel){
+  panel.classList.toggle("active", panel.id === tabId);
+ });
+
+ window.scrollTo({top:0, behavior:"smooth"});
+
+ if(tabId === "intro" || tabId === "maps"){
+  setTimeout(function(){
+   interactiveMaps.forEach(function(m){
+    if(m && typeof m.fitToScreen === "function"){
+     m.fitToScreen();
+    }
+   });
+  }, 40);
+ }
+}
+
+navButtons.forEach(function(button){
+ button.addEventListener("click", function(e){
+  e.preventDefault();
+  openTab(button.getAttribute("data-tab"));
+ });
+});
+
+/* CAPITOLE */
+
+const chapters = [
+{
+title:"1. Introducere și obiective",
+body:`
+<div class="kicker">Capitolul I</div>
+<h2>Introducere și obiectivele cercetării</h2>
+
+<p>
+Al Doilea Arbitraj de la Viena din 30 august 1940 a fost unul dintre
+evenimentele importante ale istoriei României în timpul celui de-Al
+Doilea Război Mondial. Prin această hotărâre, România a fost obligată
+să transfere Ungariei o parte din teritoriul său, cunoscut
+convențional drept Transilvania de Nord.
+<span class="ref">[1, 2]</span>
+</p>
+
+<p>
+Evenimentul trebuie analizat în contextul crizei europene din 1940,
+al revizionismului ungar și al intereselor Germaniei și Italiei.
+Consecințele au fost teritoriale, diplomatice, administrative și
+sociale.
+</p>
+
+<h3>Obiective</h3>
+<ul>
+<li>Prezentarea contextului european din 1940.</li>
+<li>Explicarea intereselor României, Ungariei, Germaniei și Italiei.</li>
+<li>Analizarea hotărârii și a transferului teritorial.</li>
+<li>Prezentarea efectelor asupra populației.</li>
+<li>Explicarea evoluțiilor din 1944–1947.</li>
+</ul>
+
+<h3>Întrebarea cercetării</h3>
+<p>
+În ce măsură Al Doilea Arbitraj de la Viena a fost rezultatul
+intereselor strategice ale Germaniei și Italiei și cum a influențat
+acesta viața populației din teritoriul transferat?
+</p>
+
+<h3>Metoda de cercetare</h3>
+<p>
+Lucrarea folosește analiza documentelor diplomatice, compararea
+studiilor istorice și verificarea datelor statistice. Sunt
+diferențiate sursele primare, precum tratatele și convențiile,
+de sursele secundare, precum monografiile și rapoartele istorice.
+</p>
+
+<h3>Ipoteza de lucru</h3>
+<p>
+Hotărârea din 1940 a fost determinată în principal de raportul
+de putere din Europa și de interesele Germaniei și Italiei.
+Consecințele au depășit domeniul teritorial și au afectat viața
+comunităților locale.
+</p>
+`
+},
+{
+title:"2. Contextul european",
+body:`
+<div class="kicker">Capitolul II</div>
+<h2>Contextul european înainte de arbitraj</h2>
+
+<p>
+În 1939, Germania a invadat Polonia, iar Al Doilea Război Mondial
+a început în Europa. În 1940, ofensiva germană din vestul
+continentului a dus la înfrângerea Franței. Marea Britanie a
+continuat războiul, dar influența sa asupra Europei Centrale și
+de Est era limitată. <span class="ref">[2]</span>
+</p>
+
+<p>
+Germania și Uniunea Sovietică își extinseseră influența în regiune.
+Statele mai mici aveau dificultăți în menținerea independenței
+decizionale. România încerca să își protejeze teritoriul, dar
+nu avea garanții internaționale eficiente.
+</p>
+
+<h3>Criza din vara anului 1940</h3>
+<p>
+În iunie 1940, România a acceptat ultimatumurile sovietice privind
+Basarabia și nordul Bucovinei. În august, tensiunile cu Ungaria
+s-au accentuat. Germania a intervenit pentru a obține o soluție
+care să mențină stabilitatea regiunii în interesul său.
+<span class="ref">[2]</span>
+</p>
+
+<h3>Poziția României</h3>
+<p>
+România se afla într-o situație diplomatică dificilă. Pierderea
+unor teritorii în vara anului 1940 a redus capacitatea statului
+român de a negocia în condiții favorabile. În acest context,
+presiunea Germaniei și Italiei a devenit decisivă.
+</p>
+`
+},
+{
+title:"3. Revizionismul ungar",
+body:`
+<div class="kicker">Capitolul III</div>
+<h2>Politica revizionistă a Ungariei</h2>
+
+<p>
+Tratatul de la Trianon din 4 iunie 1920 a stabilit noile frontiere
+ale Ungariei după Primul Război Mondial. Conducerea ungară a
+considerat tratatul nedrept și a urmărit revizuirea frontierelor.
+<span class="ref">[2]</span>
+</p>
+
+<p>
+Revizionismul a devenit o componentă importantă a politicii externe
+ungare. Guvernele de la Budapesta au căutat sprijinul marilor puteri
+pentru recuperarea unor teritorii. În anii 1938–1941, Ungaria a
+obținut modificări teritoriale prin sprijinul Germaniei și Italiei.
+<span class="ref">[2]</span>
+</p>
+
+<h3>Relațiile cu România</h3>
+<p>
+Disputa româno-ungară privind Transilvania a fost una dintre
+principalele tensiuni regionale. În 1940, negocierile directe
+nu au dus la un acord, iar Germania și Italia au impus propria
+soluție.
+</p>
+
+<h3>Importanța revizionismului</h3>
+<p>
+Revizionismul explică obiectivul politic urmărit de guvernul ungar.
+Totuși, pentru explicarea hotărârii din 1940 trebuie analizate
+și interesele puterilor care au impus decizia.
+</p>
+`
+},
+{
+title:"4. Interesele Germaniei și Italiei",
+body:`
+<div class="kicker">Capitolul IV</div>
+<h2>Interesele puterilor Axei</h2>
+
+<p>
+Germania urmărea controlul politic și economic asupra Europei
+Centrale și de Sud-Est. România avea o poziție strategică și
+resurse petroliere importante pentru economia de război germană.
+<span class="ref">[2]</span>
+</p>
+
+<p>
+Berlinul dorea să evite un conflict militar între România și
+Ungaria. Un asemenea conflict ar fi afectat stabilitatea regiunii
+și interesele economice germane. Italia a participat la decizie,
+în cadrul colaborării sale cu Germania.
+<span class="ref">[1, 2]</span>
+</p>
+
+<h3>Rolul Germaniei</h3>
+<p>
+Germania avea capacitatea politică și militară de a influența
+statele din Europa Centrală și de Sud-Est. Interesele sale
+economice și strategice au contribuit la impunerea unei soluții
+care să evite un război regional.
+</p>
+
+<h3>Rolul Italiei</h3>
+<p>
+Italia a participat la adoptarea hotărârii alături de Germania.
+Implicarea sa a conferit deciziei caracterul unei hotărâri
+comune a celor două puteri.
+</p>
+
+<h3>Interpretare</h3>
+<p>
+Hotărârea demonstrează că interesele marilor puteri au avut
+o influență decisivă asupra frontierelor statelor mai mici.
+</p>
+`
+},
+{
+title:"5. Hotărârea din 30 august",
+body:`
+<div class="kicker">Capitolul V</div>
+<h2>Desfășurarea arbitrajului</h2>
+
+<p>
+În august 1940, România și Ungaria au purtat negocieri la
+Turnu Severin. Discuțiile nu au dus la un acord. Germania și
+Italia au decis să intervină direct și au convocat reprezentanții
+celor două state la Viena. <span class="ref">[2]</span>
+</p>
+
+<p>
+La 30 august 1940, Joachim von Ribbentrop și Galeazzo Ciano
+au comunicat hotărârea. România a trebuit să accepte transferul
+teritorial în condiții de presiune diplomatică și militară.
+<span class="ref">[1, 2]</span>
+</p>
+
+<h3>Conținutul hotărârii</h3>
+<p>
+Hotărârea stabilea noua frontieră și prevedea transferul
+administrației și evacuarea teritoriului de către autoritățile
+române. Textul este publicat în colecția ONU, Reports of
+International Arbitral Awards, volumul XXVIII, paginile 407–412.
+<span class="ref">[1]</span>
+</p>
+
+<h3>Denumirea evenimentului</h3>
+<p>
+În documentul internațional apare denumirea „Award relating to
+the Territory ceded by Romania to Hungary”. În istoriografia
+românească, evenimentul este cunoscut și sub numele de
+Al Doilea Dictat de la Viena, termen care subliniază caracterul
+constrângător al hotărârii.
+</p>
+`
+},
+{
+title:"6. Teritoriul și demografia",
+body:`
+<div class="kicker">Capitolul VI</div>
+<h2>Teritoriul transferat și structura populației</h2>
+
+<p>
+Teritoriul cedat Ungariei este cunoscut convențional drept
+Transilvania de Nord. El cuprindea nordul Transilvaniei și
+zone din Crișana, Maramureș și Ținutul Secuiesc.
+Literatura istorică indică o suprafață de aproximativ
+43.000 km². <span class="ref">[2]</span>
+</p>
+
+<p>
+Recensământul maghiar din 1941 a înregistrat 2.577.291 de
+locuitori în teritoriul transferat, potrivit tabelului reprodus
+de C. A. Macartney. <span class="ref">[5, 6]</span>
+</p>
+
+<h3>Datele recensământului</h3>
+<p>
+Tabelul citat indică 1.347.012 persoane în categoria Magyar,
+1.066.353 în categoria Romanian, 47.501 în categoria German
+și 45.593 în categoria Yiddish. Celelalte categorii completează
+totalul populației înregistrate.
+</p>
+
+<h3>Limitele interpretării statistice</h3>
+<p>
+Cifrele reprezintă rezultatele recensământului maghiar din 1941.
+Ele trebuie interpretate în contextul criteriilor folosite de
+autoritățile recensământului. Naționalitatea declarată și limba
+maternă sunt indicatori diferiți.
+</p>
+
+<p>
+Comparația cu recensământul românesc din 1930 necesită atenție,
+deoarece cele două recensăminte nu au folosit în mod obligatoriu
+aceleași criterii și aceeași delimitare teritorială.
+</p>
+`
+},
+{
+title:"7. Consecințe asupra populației",
+body:`
+<div class="kicker">Capitolul VII</div>
+<h2>Consecințele sociale și umane</h2>
+
+<p>
+Schimbarea frontierei a dus la instalarea administrației maghiare
+și la înlocuirea instituțiilor românești. Au existat modificări
+în administrația locală, în sistemul școlar și în aparatul
+funcționăresc. <span class="ref">[2, 5]</span>
+</p>
+
+<p>
+În septembrie 1940 au avut loc acte de violență împotriva civililor.
+Printre cazurile documentate se numără masacrele de la Treznea,
+din 9 septembrie, și Ip, din noaptea de 13 spre 14 septembrie.
+<span class="ref">[2, 5]</span>
+</p>
+
+<p>
+Au existat refugieri, expulzări și plecări ale unor persoane.
+Aceste experiențe au diferit în funcție de localitate și de
+situația comunităților.
+</p>
+
+<h3>Holocaustul din 1944</h3>
+<p>
+În 1944, după ocuparea Ungariei de către Germania, autoritățile
+maghiare au organizat concentrarea și deportarea evreilor din
+Transilvania de Nord. Deportările s-au desfășurat în principal
+în mai și iunie 1944. Majoritatea deportaților au fost trimiși
+la Auschwitz-Birkenau. <span class="ref">[5]</span>
+</p>
+
+<h3>Analiza consecințelor</h3>
+<p>
+Experiențele comunităților au fost diferite. Cercetarea trebuie
+să distingă între politicile administrative, violențele împotriva
+civililor, persecuția antisemită și deportările din 1944.
+Aceste fenomene au avut contexte și responsabilități specifice.
+</p>
+`
+},
+{
+title:"8. Evoluțiile din 1944–1945",
+body:`
+<div class="kicker">Capitolul VIII</div>
+<h2>Eliberarea militară și revenirea administrației</h2>
+
+<p>
+La 23 august 1944, România a ieșit din alianța cu Germania și a
+trecut de partea Națiunilor Unite. Armata română a participat
+la luptele împotriva Germaniei și a aliaților săi.
+<span class="ref">[4, 7]</span>
+</p>
+
+<p>
+La 25 octombrie 1944, trupele române și sovietice au eliberat
+teritoriul Transilvaniei de Nord de sub controlul militar ungar
+și german. <span class="ref">[7]</span>
+</p>
+
+<p>
+Eliberarea militară nu a însemnat revenirea imediată și definitivă
+a administrației românești. Autoritățile române au fost retrase
+din regiune în noiembrie 1944, iar administrația sovietică a
+funcționat până în martie 1945. <span class="ref">[7]</span>
+</p>
+
+<p>
+La 9 martie 1945 a fost aprobată revenirea administrației
+românești. La 13 martie a avut loc la Cluj o manifestare publică
+legată de acest eveniment. <span class="ref">[7, 8, 9]</span>
+</p>
+
+<h3>Importanța diferențierii celor două momente</h3>
+<p>
+Data de 25 octombrie 1944 marchează eliberarea militară.
+Data de 9 martie 1945 este legată de revenirea administrației.
+Aceste două momente nu trebuie prezentate ca fiind același
+eveniment.
+</p>
+`
+},
+{
+title:"9. Anularea juridică în 1947",
+body:`
+<div class="kicker">Capitolul IX</div>
+<h2>Tratatul de Pace de la Paris</h2>
+
+<p>
+La 10 februarie 1947 a fost semnat Tratatul de Pace cu România.
+Articolul 1 stabilea frontierele României existente la
+1 ianuarie 1941, cu excepția frontierei româno-ungare.
+<span class="ref">[3]</span>
+</p>
+
+<p>
+Articolul 2 declara nule și neavenite hotărârile Arbitrajului
+de la Viena din 30 august 1940. Același articol restabilea
+frontiera dintre România și Ungaria conform situației de la
+1 ianuarie 1938. <span class="ref">[3]</span>
+</p>
+
+<h3>Legătura cu armistițiul din 1944</h3>
+<p>
+Convenția de Armistițiu din 12 septembrie 1944, prin articolul 19,
+prevăzuse deja nulitatea hotărârii din 1940 și revenirea
+Transilvaniei sau a celei mai mari părți a acesteia la România,
+sub rezerva confirmării prin tratatul de pace.
+<span class="ref">[4]</span>
+</p>
+
+<h3>Consecința juridică</h3>
+<p>
+Tratatul de Pace din 1947 a stabilit cadrul juridic internațional
+pentru anularea hotărârii teritoriale din 1940 și restabilirea
+frontierei româno-ungare de la 1 ianuarie 1938.
+</p>
+`
+}
+];
+
+let chapterIndex = 0;
+const menu = document.getElementById("chapterMenu");
+const content = document.getElementById("chapterContent");
+const prevBtn = document.getElementById("previous");
+const nextBtn = document.getElementById("next");
+
+function renderChapter(){
+ if(!menu || !content) return;
+ menu.innerHTML = "";
+
+ chapters.forEach(function(chapter, index){
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = chapter.title;
+  button.className = index === chapterIndex ? "active" : "";
+  button.setAttribute("aria-pressed", String(index === chapterIndex));
+
+  button.addEventListener("click", function(){
+   chapterIndex = index;
+   renderChapter();
+  });
+
+  menu.appendChild(button);
+ });
+
+ content.innerHTML = chapters[chapterIndex].body;
+
+ if(prevBtn) prevBtn.disabled = chapterIndex === 0;
+ if(nextBtn) nextBtn.disabled = chapterIndex === chapters.length - 1;
+}
+
+if(prevBtn){
+ prevBtn.addEventListener("click", function(){
+  if(chapterIndex > 0){
+   chapterIndex--;
+   renderChapter();
+  }
+ });
+}
+
+if(nextBtn){
+ nextBtn.addEventListener("click", function(){
+  if(chapterIndex < chapters.length - 1){
+   chapterIndex++;
+   renderChapter();
+  }
+ });
+}
+
+renderChapter();
+
+/* CRONOLOGIE */
+
+const events = [
+["4 iunie 1920","Semnarea Tratatului de la Trianon, care stabilește noile frontiere ale Ungariei după Primul Război Mondial."],
+["23 august 1939","Germania și Uniunea Sovietică semnează Pactul Ribbentrop-Molotov."],
+["1 septembrie 1939","Germania invadează Polonia. Începe Al Doilea Război Mondial în Europa."],
+["26–28 iunie 1940","România acceptă ultimatumurile sovietice privind Basarabia și nordul Bucovinei."],
+["30 august 1940","Germania și Italia impun Al Doilea Arbitraj de la Viena."],
+["7 septembrie 1940","România și Bulgaria semnează Tratatul de la Craiova."],
+["9 septembrie 1940","Are loc masacrul de la Treznea."],
+["13–14 septembrie 1940","Are loc masacrul de la Ip."],
+["12 septembrie 1944","Este semnată Convenția de Armistițiu cu România. Articolul 19 se referă la Transilvania."],
+["25 octombrie 1944","Teritoriul Transilvaniei de Nord este eliberat de sub controlul militar ungar și german."],
+["9 martie 1945","Este aprobată revenirea administrației românești în Transilvania de Nord."],
+["13 martie 1945","La Cluj are loc o manifestare publică legată de revenirea administrației românești."],
+["10 februarie 1947","Este semnat Tratatul de Pace cu România la Paris."]
+];
+
+const timeline = document.getElementById("timelineContent");
+
+if(timeline){
+ events.forEach(function(ev){
+  const article = document.createElement("article");
+  article.className = "event";
+
+  const date = document.createElement("div");
+  date.className = "date";
+  date.textContent = ev[0];
+
+  const paragraph = document.createElement("p");
+  paragraph.textContent = ev[1];
+
+  article.appendChild(date);
+  article.appendChild(paragraph);
+  timeline.appendChild(article);
+ });
+}
+
+/* HARTĂ INTERACTIVĂ (ZOOM + PAN + MARKERE) */
+
+const interactiveMaps = [];
+
+function mountInteractiveMap(hostId, imageSrc, altText, insertBeforeEl, storageKey){
+ const host = document.getElementById(hostId);
+ if(!host || !insertBeforeEl) return null;
+
+ const toolbar = document.createElement("div");
+ toolbar.className = "imap-toolbar";
+ toolbar.innerHTML =
+  '<span class="small muted">Scroll: zoom · Trage: deplasare · Dublu-clic: reset</span>' +
+  '<div class="imap-actions">' +
+   '<button type="button" class="btn" data-act="out">−</button>' +
+   '<span class="imap-zoom-val" data-act="val">100%</span>' +
+   '<button type="button" class="btn" data-act="in">+</button>' +
+   '<button type="button" class="btn" data-act="reset">Reset</button>' +
+   '<button type="button" class="btn" data-act="pin">+ Marker</button>' +
+  '</div>';
+
+ const viewport = document.createElement("div");
+ viewport.className = "imap-viewport";
+
+ const canvas = document.createElement("div");
+ canvas.className = "imap-canvas";
+
+ const img = document.createElement("img");
+ img.src = imageSrc;
+ img.alt = altText;
+
+ const pinsLayer = document.createElement("div");
+ canvas.appendChild(img);
+ canvas.appendChild(pinsLayer);
+ viewport.appendChild(canvas);
+
+ const errorMsg = document.createElement("p");
+ errorMsg.className = "small muted";
+ errorMsg.hidden = true;
+ errorMsg.textContent = "Imaginea " + imageSrc + " nu a fost găsită. Pune fotografia " + imageSrc + " în același folder cu fișierul HTML.";
+
+ const noteBox = document.createElement("div");
+ noteBox.className = "imap-note";
+ noteBox.hidden = true;
+
+ host.insertBefore(toolbar, insertBeforeEl);
+ host.insertBefore(viewport, insertBeforeEl);
+ host.insertBefore(errorMsg, insertBeforeEl);
+ host.insertBefore(noteBox, insertBeforeEl);
+
+ const valEl = toolbar.querySelector('[data-act="val"]');
+ const pinBtn = toolbar.querySelector('[data-act="pin"]');
+
+ let scale = 1, panX = 0, panY = 0;
+ let isDragging = false, moved = false, startX = 0, startY = 0;
+ let pinMode = false, activePinId = null;
+ let pins = [];
+ try{
+  pins = JSON.parse(localStorage.getItem(storageKey) || "[]");
+ }catch(e){
+  pins = [];
+ }
+
+ function applyTransform(){
+  canvas.style.transform = "translate(" + panX + "px, " + panY + "px) scale(" + scale + ")";
+  if(valEl) valEl.textContent = Math.round(scale * 100) + "%";
+ }
+
+ function savePins(){
+  try{
+   localStorage.setItem(storageKey, JSON.stringify(pins));
+  }catch(e){}
+ }
+
+ function renderPins(){
+  pinsLayer.innerHTML = "";
+  if(!img.naturalWidth || !img.naturalHeight) return;
+  pins.forEach(function(pin){
+   const el = document.createElement("div");
+   el.className = "imap-pin";
+   el.style.left = (pin.nx * img.naturalWidth) + "px";
+   el.style.top = (pin.ny * img.naturalHeight) + "px";
+   el.title = pin.title;
+   el.addEventListener("click", function(e){
+    e.stopPropagation();
+    activePinId = pin.id;
+    noteBox.hidden = false;
+    noteBox.innerHTML =
+     "<strong>" + escapeHtml(pin.title) + "</strong>" +
+     "<p class='small'>" + escapeHtml(pin.desc || "Fără notiță suplimentară.") + "</p>" +
+     "<button type='button' class='btn' id='del_" + pin.id + "' style='padding:4px 9px;font-size:.76rem'>Șterge markerul</button>";
+    const delBtn = document.getElementById("del_" + pin.id);
+    if(delBtn){
+     delBtn.addEventListener("click", function(){
+      pins = pins.filter(function(item){ return item.id !== pin.id; });
+      savePins();
+      renderPins();
+      noteBox.hidden = true;
+      activePinId = null;
+     });
+    }
+   });
+   pinsLayer.appendChild(el);
+  });
+ }
+
+ function fitToScreen(){
+  if(!img.naturalWidth || !img.naturalHeight) return;
+  const vw = viewport.clientWidth;
+  const vh = viewport.clientHeight;
+  if(!vw || !vh) return;
+  const pad = 20;
+  const fit = Math.min((vw - pad) / img.naturalWidth, (vh - pad) / img.naturalHeight, 1);
+  scale = Math.max(0.1, fit);
+  panX = (vw - img.naturalWidth * scale) / 2;
+  panY = (vh - img.naturalHeight * scale) / 2;
+  applyTransform();
+  renderPins();
+ }
+
+ function zoomAt(factor, clientX, clientY){
+  if(!img.naturalWidth) return;
+  const rect = viewport.getBoundingClientRect();
+  const ox = clientX - rect.left;
+  const oy = clientY - rect.top;
+  const nextScale = Math.min(8, Math.max(0.1, scale * factor));
+  const ratio = nextScale / scale;
+  panX = ox - ratio * (ox - panX);
+  panY = oy - ratio * (oy - panY);
+  scale = nextScale;
+  applyTransform();
+ }
+
+ img.addEventListener("load", function(){
+  errorMsg.hidden = true;
+  viewport.hidden = false;
+  fitToScreen();
+ });
+
+ img.addEventListener("error", function(){
+  viewport.hidden = true;
+  errorMsg.hidden = false;
+ });
+
+ viewport.addEventListener("wheel", function(e){
+  e.preventDefault();
+  zoomAt(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX, e.clientY);
+ }, {passive:false});
+
+ viewport.addEventListener("mousedown", function(e){
+  if(e.button !== 0) return;
+  isDragging = true;
+  moved = false;
+  startX = e.clientX - panX;
+  startY = e.clientY - panY;
+  viewport.classList.add("dragging");
+ });
+
+ window.addEventListener("mousemove", function(e){
+  if(!isDragging) return;
+  const nx = e.clientX - startX;
+  const ny = e.clientY - startY;
+  if(Math.hypot(nx - panX, ny - panY) > 4) moved = true;
+  panX = nx;
+  panY = ny;
+  applyTransform();
+ });
+
+ window.addEventListener("mouseup", function(){
+  isDragging = false;
+  viewport.classList.remove("dragging");
+ });
+
+ viewport.addEventListener("click", function(e){
+  if(moved) return;
+  if(pinMode && img.naturalWidth && img.naturalHeight){
+   const rect = canvas.getBoundingClientRect();
+   const ix = (e.clientX - rect.left) / scale;
+   const iy = (e.clientY - rect.top) / scale;
+   if(ix >= 0 && iy >= 0 && ix <= img.naturalWidth && iy <= img.naturalHeight){
+    const title = prompt("Numele locului / județului:");
+    if(title && title.trim()){
+     const desc = prompt("Notiță istorică (opțional):") || "";
+     pins.push({
+      id: String(Date.now()) + "_" + Math.random().toString(36).slice(2, 6),
+      nx: ix / img.naturalWidth,
+      ny: iy / img.naturalHeight,
+      title: title.trim(),
+      desc: desc.trim()
+     });
+     savePins();
+     renderPins();
+    }
+   }
+   pinMode = false;
+   pinBtn.classList.remove("active-tool");
+   viewport.classList.remove("pin-mode");
+  }else if(activePinId){
+   noteBox.hidden = true;
+   activePinId = null;
+  }
+ });
+
+ viewport.addEventListener("dblclick", fitToScreen);
+
+ toolbar.querySelector('[data-act="in"]').addEventListener("click", function(){
+  const r = viewport.getBoundingClientRect();
+  zoomAt(1.25, r.left + r.width / 2, r.top + r.height / 2);
+ });
+
+ toolbar.querySelector('[data-act="out"]').addEventListener("click", function(){
+  const r = viewport.getBoundingClientRect();
+  zoomAt(1 / 1.25, r.left + r.width / 2, r.top + r.height / 2);
+ });
+
+ toolbar.querySelector('[data-act="reset"]').addEventListener("click", fitToScreen);
+
+ pinBtn.addEventListener("click", function(){
+  pinMode = !pinMode;
+  pinBtn.classList.toggle("active-tool", pinMode);
+  viewport.classList.toggle("pin-mode", pinMode);
+ });
+
+ return {fitToScreen: fitToScreen};
+}
+
+const mIntro = mountInteractiveMap(
+ "introMapHost",
+ MAP_ASSETS.map1938,
+ "Regatul României — Harta administrativă 1938",
+ document.getElementById("introMapCaption"),
+ "viena1940_map_intro"
+);
+
+const m38 = mountInteractiveMap(
+ "map38Host",
+ MAP_ASSETS.map1938,
+ "Regatul României — Harta administrativă 1938 (situația la 1938)",
+ document.getElementById("map38Legend"),
+ "viena1940_map_1938"
+);
+
+const m40 = mountInteractiveMap(
+ "map40Host",
+ MAP_ASSETS.map1940,
+ "Împărțirea administrativ-teritorială a Regatului României în anul 1940",
+ document.getElementById("map40Legend"),
+ "viena1940_map_1940"
+);
+
+const m47 = mountInteractiveMap(
+ "map47Host",
+ MAP_ASSETS.map1947,
+ "Organizarea administrativă a Regatului României (1947)",
+ document.getElementById("map47Legend"),
+ "viena1940_map_1947"
+);
+
+[mIntro, m38, m40, m47].forEach(function(m){
+ if(m) interactiveMaps.push(m);
+});
+
+window.addEventListener("resize", function(){
+ interactiveMaps.forEach(function(m){
+  if(m && typeof m.fitToScreen === "function"){
+   m.fitToScreen();
+  }
+ });
+});
+
+/* HĂRȚI TABS */
+
+document.querySelectorAll("[data-map]").forEach(function(button){
+ button.addEventListener("click", function(){
+  document.querySelectorAll("[data-map]").forEach(function(item){
+   item.classList.remove("active");
+  });
+
+  document.querySelectorAll(".mapstage").forEach(function(stage){
+   stage.classList.remove("active");
+  });
+
+  button.classList.add("active");
+
+  const stage = document.getElementById(button.getAttribute("data-map"));
+  if(stage) stage.classList.add("active");
+  setTimeout(function(){
+   interactiveMaps.forEach(function(m){
+    if(m && typeof m.fitToScreen === "function"){
+     m.fitToScreen();
+    }
+   });
+  }, 40);
+ });
+});
+
+/* MOD PREZENTARE */
+
+const presentBtn = document.getElementById("presentBtn");
+if(presentBtn){
+ presentBtn.addEventListener("click", function(){
+  document.body.classList.toggle("presentation");
+  const enabled = document.body.classList.contains("presentation");
+  this.textContent = enabled ? "Ieși din prezentare" : "Mod prezentare";
+ });
+}
+
+/* TEST */
+
+const questions = [
+{
+q:"În ce zi a fost adoptat Al Doilea Arbitraj de la Viena?",
+a:["23 august 1940","30 august 1940","7 septembrie 1940","10 februarie 1947"],
+c:1,
+e:"Hotărârea a fost adoptată la 30 august 1940."
+},
+{
+q:"Ce două state au impus hotărârea?",
+a:["Germania și Italia","Germania și URSS","Italia și Ungaria","Franța și Marea Britanie"],
+c:0,
+e:"Germania și Italia au comunicat hotărârea."
+},
+{
+q:"Ce teritoriu a fost transferat Ungariei?",
+a:["Basarabia","Cadrilaterul","Nordul Transilvaniei și zone învecinate","Bucovina de Sud"],
+c:2,
+e:"Teritoriul este cunoscut convențional drept Transilvania de Nord."
+},
+{
+q:"Ce tratat a declarat nule hotărârile din 1940?",
+a:["Tratatul de la Trianon","Tratatul de la Craiova","Tratatul de Pace din 1947","Pactul Ribbentrop-Molotov"],
+c:2,
+e:"Articolul 2 al Tratatului de Pace din 1947 a declarat hotărârile nule și neavenite."
+},
+{
+q:"Când a fost eliberat militar teritoriul?",
+a:["25 octombrie 1944","9 martie 1945","13 martie 1945","10 februarie 1947"],
+c:0,
+e:"25 octombrie 1944 marchează eliberarea militară."
+},
+{
+q:"Când a fost aprobată revenirea administrației românești?",
+a:["30 august 1940","25 octombrie 1944","9 martie 1945","10 februarie 1947"],
+c:2,
+e:"Aprobarea revenirii administrației a avut loc la 9 martie 1945."
+},
+{
+q:"Ce articol al Convenției de Armistițiu din 1944 se referă la Transilvania?",
+a:["Articolul 1","Articolul 10","Articolul 19","Articolul 25"],
+c:2,
+e:"Articolul 19 se referă la hotărârea de la Viena și Transilvania."
+},
+{
+q:"În ce luni au avut loc principalele deportări ale evreilor din Transilvania de Nord?",
+a:["Ianuarie și februarie 1944","Mai și iunie 1944","Septembrie și octombrie 1944","Noiembrie și decembrie 1944"],
+c:1,
+e:"Deportările au avut loc în principal în mai și iunie 1944."
+},
+{
+q:"Ce eveniment a avut loc la Treznea la 9 septembrie 1940?",
+a:["Semnarea unui tratat","Un masacru împotriva civililor","Eliberarea localității","Un recensământ"],
+c:1,
+e:"La Treznea a avut loc un masacru împotriva civililor."
+},
+{
+q:"Ce dată a fost folosită pentru restabilirea frontierei româno-ungare în Tratatul din 1947?",
+a:["1 ianuarie 1938","1 ianuarie 1940","1 ianuarie 1941","30 august 1940"],
+c:0,
+e:"Articolul 2 a restabilit frontiera conform situației de la 1 ianuarie 1938."
+},
+{
+q:"Care este diferența dintre 25 octombrie 1944 și 9 martie 1945?",
+a:[
+"Nu există nicio diferență",
+"Prima dată marchează eliberarea militară, a doua revenirea administrației",
+"Prima dată este semnarea tratatului de pace",
+"A doua dată marchează arbitrajul"
+],
+c:1,
+e:"Eliberarea militară și revenirea administrației sunt două momente istorice distincte."
+},
+{
+q:"Ce tip de sursă este hotărârea din 30 august 1940?",
+a:[
+"O sursă primară diplomatică",
+"O lucrare de ficțiune",
+"Un manual școlar",
+"O statistică demografică"
+],
+c:0,
+e:"Hotărârea este un document diplomatic contemporan evenimentului."
+}
+];
+
+let questionIndex = 0;
+let score = 0;
+let answered = false;
+
+function renderQuestion(){
+ const question = questions[questionIndex];
+ answered = false;
+
+ const resultEl = document.getElementById("quizResult");
+ const barEl = document.getElementById("progressBar");
+ const area = document.getElementById("quizArea");
+ const next = document.getElementById("nextQuestion");
+
+ if(!area || !next) return;
+
+ if(resultEl) resultEl.hidden = true;
+ if(barEl) barEl.style.width = ((questionIndex + 1) / questions.length * 100) + "%";
+
+ area.innerHTML = "";
+
+ const counter = document.createElement("p");
+ counter.className = "small muted";
+ counter.textContent = "Întrebarea " + (questionIndex + 1) + " din " + questions.length;
+
+ const title = document.createElement("h3");
+ title.textContent = question.q;
+
+ const options = document.createElement("div");
+ options.id = "options";
+
+ const feedback = document.createElement("p");
+ feedback.id = "feedback";
+ feedback.setAttribute("aria-live", "polite");
+
+ area.appendChild(counter);
+ area.appendChild(title);
+ area.appendChild(options);
+ area.appendChild(feedback);
+
+ question.a.forEach(function(answer, index){
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "quiz-option";
+  button.textContent = answer;
+  button.addEventListener("click", function(){
+   chooseAnswer(index);
+  });
+  options.appendChild(button);
+ });
+
+ next.disabled = true;
+ next.textContent = questionIndex === questions.length - 1 ? "Vezi rezultatul" : "Următoarea întrebare";
+}
+
+function chooseAnswer(index){
+ if(answered) return;
+ answered = true;
+
+ const question = questions[questionIndex];
+ const buttons = document.querySelectorAll(".quiz-option");
+
+ buttons.forEach(function(button, i){
+  button.disabled = true;
+  if(i === question.c){
+   button.classList.add("correct");
+  }
+  if(i === index && i !== question.c){
+   button.classList.add("wrong");
+  }
+ });
+
+ const feedback = document.getElementById("feedback");
+ if(feedback){
+  if(index === question.c){
+   score++;
+   feedback.textContent = "Corect. " + question.e;
+  }else{
+   feedback.textContent = "Răspuns incorect. " + question.e;
+  }
+ }
+
+ const next = document.getElementById("nextQuestion");
+ if(next) next.disabled = false;
+}
+
+const nextQuestionBtn = document.getElementById("nextQuestion");
+if(nextQuestionBtn){
+ nextQuestionBtn.addEventListener("click", function(){
+  if(!answered) return;
+
+  if(questionIndex < questions.length - 1){
+   questionIndex++;
+   renderQuestion();
+  }else{
+   const area = document.getElementById("quizArea");
+   const barEl = document.getElementById("progressBar");
+   const result = document.getElementById("quizResult");
+
+   if(area) area.innerHTML = "";
+   if(barEl) barEl.style.width = "100%";
+
+   if(result){
+    result.hidden = false;
+    const title = document.createElement("h3");
+    title.textContent = "Rezultatul tău: " + score + " din " + questions.length;
+
+    const paragraph = document.createElement("p");
+    if(score >= 10){
+     paragraph.textContent = "Foarte bine. Ai înțeles aproape toate informațiile testate.";
+    }else if(score >= 7){
+     paragraph.textContent = "Rezultat bun. Recitește capitolele unde ai greșit.";
+    }else{
+     paragraph.textContent = "Recitește cercetarea și încearcă din nou.";
+    }
+
+    result.replaceChildren(title, paragraph);
+   }
+
+   this.disabled = true;
+  }
+ });
+}
+
+const restartQuizBtn = document.getElementById("restartQuiz");
+if(restartQuizBtn){
+ restartQuizBtn.addEventListener("click", function(){
+  questionIndex = 0;
+  score = 0;
+  renderQuestion();
+ });
+}
+
+renderQuestion();
+</script>
+</body>
+</html>
